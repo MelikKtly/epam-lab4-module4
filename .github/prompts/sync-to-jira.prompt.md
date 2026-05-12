@@ -83,8 +83,8 @@ status: draft
 epic: "EPIC-001"
 sync:
   jira:
-    url: "https://yourname-workshop.atlassian.net/browse/MCPW-1"
-    issue_key: "MCPW-1"
+    url: "https://melikatilla.atlassian.net/browse/MCPW2-1"
+    issue_key: "MCPW2-1"
     synced_at: "2025-12-03T15:00:00Z"
 ---
 ```
@@ -109,7 +109,7 @@ sync:
 
 ## Configuration
 
-**Default Project:** MCPW
+**Default Project:** MCPW2
 **Story Folder:** specs/stories/
 **Epic Folder:** specs/epics/
 

@@ -42,7 +42,7 @@ epam-lab4-module4/
 ### 2. Atlassian Sandbox Hesabı
 - [https://www.atlassian.com/try/cloud/signup](https://www.atlassian.com/try/cloud/signup) adresinde sandbox hesabı oluşturun
 - Jira projesi oluşturun (Proje anahtarı: `MCPW`)
-- Confluence space'i oluşturun (Space key: `MCPDOCS`)
+- Confluence space'i oluşturun (Space key: `MCPW`)
 
 ### 3. Playwright Browser Yükleyin
 ```bash

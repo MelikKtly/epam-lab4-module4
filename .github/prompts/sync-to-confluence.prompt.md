@@ -7,7 +7,7 @@ description: "Batch sync all PRD markdown files to Confluence space"
 
 ## Objective
 
-Sync all Product Requirements Documents (PRDs) in `specs/prds/` to Confluence space **MCPDOCS** (or specified space).
+Sync all Product Requirements Documents (PRDs) in `specs/prds/` to Confluence space **MCPW** (or specified space).
 
 ## Instructions
 
@@ -22,7 +22,7 @@ For each PRD file:
 
 **If NO `sync.confluence` in frontmatter:**
 - Action: **CREATE** new Confluence page
-- Space: Use default space (MCPDOCS) or specified
+- Space: Use default space (MCPW) or specified
 - Title: Use `title` field from frontmatter
 - Parent: None (root-level page)
 
@@ -95,9 +95,9 @@ status: draft
 jira_epic_key: "MCPW-5"
 sync:
   confluence:
-    url: "https://yourname-workshop.atlassian.net/wiki/spaces/MCPDOCS/pages/12345678"
+    url: "https://melikatilla.atlassian.net/wiki/spaces/MCPW/pages/12345678"
     page_id: "12345678"
-    space_key: "MCPDOCS"
+    space_key: "MCPW"
     synced_at: "2025-12-03T15:10:00Z"
 ---
 ```
@@ -122,7 +122,7 @@ sync:
 
 ## Configuration
 
-**Default Space:** MCPDOCS
+**Default Space:** MCPW
 **PRD Folder:** specs/prds/
 **Parent Page:** None (root-level)
 
